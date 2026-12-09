@@ -1,0 +1,2 @@
+# Source data
+Download the original [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce). Extract the nine original CSV files directly into `data/raw/` (do not rename them). See `src/sources.py` for exact expected names and headers. The project does not redistribute raw data. Check the dataset licence before publishing derived outputs; attribute Olist and Kaggle. Do not upload customer-level records or review text.
